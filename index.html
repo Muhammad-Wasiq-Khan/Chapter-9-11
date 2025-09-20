@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Question 1
+        var city = prompt("Enter a City name")
+
+        if (city === "karachi") {
+            document.write("Welcome to the Cit of Lights<br>")
+        } else if (city === "") {
+
+        }
+
+        var gender = prompt("Please Enter your gender")
+
+        if (gender === "man" || gender === "boy") {
+            document.write("Good Morning Sir<br>")
+        } else if (gender === "woman" || gender === "girl") {
+            document.write("Good Morning Ma'am<br>")
+        } else {
+            document.write("There are only two genders!")
+        }
+
+        var color = prompt("Please Enter a Color (Green, Yellow, Red, )")
+
+        if (color === "Green") {
+            document.write("Move Now<br>")
+        } else if (color === "Yellow") {
+            document.write("Ready to move<br>")
+        } else if (color === "Red") {
+            document.write("Must Stop<br>")
+        } else {
+            document.write("Please Enter a color from the mentioned colors")
+        }
+
+
+        var fuel = +prompt("Enter the Current amount of Fuel (in litres)")
+
+        if (fuel <= 0.25) {
+            document.write("Please refill the fuel in your Car")
+        } else {
+            document.write("No need to refill")
+        }
+
+        var a = 4;
+        if (++a === 5) {
+            alert("given condition for variable a is true");
+        }
+
+        var b = 82;
+        if (b++ === 83) {
+            alert("given condition for variable b is true");
+        }
+        var c = 12;
+        if (c++ === 13) {
+            alert("condition 1 is true");
+        }
+        if (c === 13) {
+            alert("condition 2 is true");
+        }
+        if (++c < 14) {
+            alert("condition 3 is true");
+        }
+        if (c === 14) {
+            alert("condition 4 is true");
+        }
+        var materialCost = 20000;
+        var laborCost = 2000;
+        var totalCost = materialCost + laborCost;
+        if (totalCost === laborCost + materialCost) {
+            alert("The cost equals");
+        }
+        if (true) {
+            alert("True");
+        }
+        if (false) {
+            alert("False");
+        }
+        if ("car" < "cat") {
+            alert("car is smaller than cat");
+        }
+
+
+        document.write("<h1>Marks Sheet</h1>")
+        document.write("Total marks:")
+        document.write("Marks obtained:")
+        document.write("Percentage:")
+
+        var secretNum = 6
+        var userNum = +prompt("Enter any number ranging (1-10)")
+
+        if (userNum === secretNum) {
+            document.write("Bingo!<br>")
+        } else if (userNum === --secretNum) {
+            document.write("Guess a Bigger Number<br>")
+        } else if (userNum === ++secretNum) {
+            document.write("Guess a Smaller Number<br>")
+        } else if (isNaN(userNum)) {
+            document.write("Please Enter a Number<br>")
+        } else if (userNum > 10 || userNum < 1) {
+            document.write("Number is out of the given range<br>")
+        }
+
+
+        var num = +prompt("Enter any number")
+        var check = num % 3
+        if (!isNaN(num)) {
+            if (check === 0) {
+                document.write("Number is  divisible by 3.<br>")
+            } else {
+                document.write("Number is not divisible by 3.<br>")
+            }
+        } else {
+            document.write("Please Enter a Number!<br>")
+        }
+
+        var temp = +prompt("Enter The current Temperature")
+
+        if (temp >= 40 && temp <= 60) {
+            document.write("Its too hot outside<br>")
+        } else if (temp >= 30 && temp <= 39) {
+            document.write("The weather today is Normal<br>")
+        } else if (temp >= 20 && temp <= 29) {
+            document.write("Today's weather is Cool.<br>")
+        } else if (temp >= 10 && temp <= 19) {
+            document.write("OMG! Today's weather is so cool.<br>")
+        } else if (temp >= 60 || temp <= 0) {
+            document.write("Where on earth are you living!<br>")
+        }
+
+
+        var a = +prompt("Enter First Number")
+        var b = +prompt("Enter Second Number")
+        var operator = prompt("Enter the Operation you want to perform(+,-,*,/,%)")
+
+        if (operator === "+") {
+            document.write(a + " + " + b + " = " + (a + b))
+        } else if (operator === "-") {
+            document.write(a + " - " + b + " = " + (a - b))
+        } else if (operator === "*") {
+            document.write(a + " * " + b + " = " + (a * b))
+        } else if (operator === " /") {
+            document.write(a + " /" + b + " = " + (a / b))
+        } else if (operator === "%") {
+            document.write(a + " / " + b + " = " + (a / b) + "Reminder=" + (a % b))
+        } else {
+            document.write("Please enter the mentioned operators")
+        }
+    </script>
+</body>
+
+</html>
